@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "serverfolders",
+  "version": "${version}",
+  "name": "Server Folders",
+  "description": "New gui idea for Minecaft's server list. Never touches servers.dat.",
+  "authors": ["Vyn/Corvynn"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.vyn.serverfolders.ServerFoldersClient"]
+  },
+  "mixins": ["serverfolders.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

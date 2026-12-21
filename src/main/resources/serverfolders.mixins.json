@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.vyn.serverfolders.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "JoinMultiplayerScreenAccessor",
+    "JoinMultiplayerScreenMixin",
+    "MinecraftMixin",
+    "OnlineServerEntryAccessor",
+    "ServerListMixin",
+    "ServerSelectionListMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
