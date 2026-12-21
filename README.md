@@ -28,7 +28,7 @@ A new (probbably) take on Minecraft's Multiplayer screen
 
 ## Building from this repo
 
-This repo doesn't include the `gradlew` scripts, so you need Gradle installed. Use the version listed in `gradle/wrapper/gradle-wrapper.properties`.
+This repo doesn't include the `gradlew` scripts (becuase im an idiot), so you need Gradle installed. Use the version listed in `gradle/wrapper/gradle-wrapper.properties`.
 
 ```bash
 git clone https://github.com/Corvynn/ServerFolders.git
