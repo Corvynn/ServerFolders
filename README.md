@@ -46,4 +46,4 @@ Folders, pins and layout are saved to `config/server_folders.json`. The mod keep
 
 MIT (as declared in `fabric.mod.json`).
 
-<sub>For transparancy, Claude was used to assist in the development of this qwq</sub>
+<sub>For transparancy, Claude was used to assist in the development / debugging assistant of this qwq</sub>
