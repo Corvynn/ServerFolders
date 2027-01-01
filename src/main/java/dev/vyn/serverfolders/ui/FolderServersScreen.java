@@ -799,7 +799,7 @@ public class FolderServersScreen extends JoinMultiplayerScreen {
                 if (p != null) store.toggleCollapsed(p.id);
             }
             case DOT -> {
-                if (p != null && p.folder != null) store.cycleColor(p.folder);
+                if (p != null && p.folder != null) this.minecraft.setScreen(new ColorPickerScreen(this, p.folder));
             }
             case RESIZE -> {
                 if (liveSizeId != null) {

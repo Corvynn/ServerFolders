@@ -408,6 +408,18 @@ public final class FolderStore {
         save();
     }
 
+    /** Sets a custom colour (RGB, alpha is forced to opaque). */
+    public void setColor(Folder folder, int rgb) {
+        folder.color = 0xFF000000 | (rgb & 0xFFFFFF);
+        save();
+    }
+
+    /** Goes back to the automatic palette colour for this folder. */
+    public void resetColor(Folder folder) {
+        folder.color = 0;
+        save();
+    }
+
     public void togglePin(String key) {
         if (!data.pinned.remove(key)) data.pinned.add(key);
         save();
